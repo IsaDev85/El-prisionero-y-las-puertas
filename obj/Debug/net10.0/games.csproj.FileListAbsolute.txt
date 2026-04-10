@@ -1,0 +1,14 @@
+C:\Users\Sharboi85\Documents\Codes\csharp\games\bin\Debug\net10.0\games.exe
+C:\Users\Sharboi85\Documents\Codes\csharp\games\bin\Debug\net10.0\games.deps.json
+C:\Users\Sharboi85\Documents\Codes\csharp\games\bin\Debug\net10.0\games.runtimeconfig.json
+C:\Users\Sharboi85\Documents\Codes\csharp\games\bin\Debug\net10.0\games.dll
+C:\Users\Sharboi85\Documents\Codes\csharp\games\bin\Debug\net10.0\games.pdb
+C:\Users\Sharboi85\Documents\Codes\csharp\games\obj\Debug\net10.0\games.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sharboi85\Documents\Codes\csharp\games\obj\Debug\net10.0\games.AssemblyInfoInputs.cache
+C:\Users\Sharboi85\Documents\Codes\csharp\games\obj\Debug\net10.0\games.AssemblyInfo.cs
+C:\Users\Sharboi85\Documents\Codes\csharp\games\obj\Debug\net10.0\games.csproj.CoreCompileInputs.cache
+C:\Users\Sharboi85\Documents\Codes\csharp\games\obj\Debug\net10.0\games.dll
+C:\Users\Sharboi85\Documents\Codes\csharp\games\obj\Debug\net10.0\refint\games.dll
+C:\Users\Sharboi85\Documents\Codes\csharp\games\obj\Debug\net10.0\games.pdb
+C:\Users\Sharboi85\Documents\Codes\csharp\games\obj\Debug\net10.0\games.genruntimeconfig.cache
+C:\Users\Sharboi85\Documents\Codes\csharp\games\obj\Debug\net10.0\ref\games.dll
